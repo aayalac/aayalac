@@ -19,6 +19,7 @@ Soy ingeniero de sistemas con experiencia en desarrollo de software y soluciones
   - APIs
   - MVC
   - Clean Architecture + DDD
+  - Vertical Slice
 
 - He desarrollado soluciones con bases de datos como:
   - SQL Server
@@ -62,7 +63,6 @@ Soy ingeniero de sistemas con experiencia en desarrollo de software y soluciones
 - Estoy desarrollando un frontend en Angular para mostrar mi CV.
 - Estoy desplegando localmente un entorno con servicios de bases de datos, CRM Odoo, microservicios y contenedores.
 - Estoy trabajando en un pequeño proyecto para mejorar y proyectar finanzas personales, con la tecnología aún por definir.
-- Me inclino hacia la implementación de soluciones tecnológicas personalizadas de forma transversal, abarcando no solo infraestructura y redes, sino también lógica de negocio y aplicaciones individuales.
 
 ## Enfoque
 
