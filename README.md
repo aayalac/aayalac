@@ -16,8 +16,7 @@ Soy ingeniero de sistemas con experiencia en desarrollo de software y soluciones
 - He implementado soluciones en proyectos con tecnología .NET, incluyendo:
   - Arquitecturas de N capas
   - Microservicios
-  - APIs
-  - MVC
+  - APIs (Swagger, REST, SOAP)
   - Clean Architecture + DDD
   - Vertical Slice
 
@@ -27,7 +26,10 @@ Soy ingeniero de sistemas con experiencia en desarrollo de software y soluciones
   - PostgreSQL
 
 - He implementado servicios de infraestructura local (IaaS) para varios clientes.
+  - Proxmox
+  - VMWare
 - He realizado despliegues con Docker y Kubernetes mediante CI/CD.
+  - Tecnologia Harbor
 
 ## Cursos y formación
 
