@@ -65,6 +65,7 @@ Soy ingeniero de sistemas con experiencia en desarrollo de software y soluciones
 - Estoy desarrollando un frontend en Angular para mostrar mi CV.
 - Estoy desplegando localmente un entorno con servicios de bases de datos, CRM Odoo, microservicios y contenedores.
 - Estoy trabajando en un pequeño proyecto para mejorar y proyectar finanzas personales, con la tecnología aún por definir.
+- Automatizo la selección de comidas con el proyecto [MenuSemanal](https://github.com/aayalac/MenuSemanal)
 
 ## Enfoque
 
