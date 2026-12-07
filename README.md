@@ -43,6 +43,7 @@ Soy ingeniero de sistemas con experiencia en desarrollo de software y soluciones
 - [Github Copilot para Programadores .NET](https://1drv.ms/b/c/2c458d813fe54e00/IQBSjP4vs2zxTL5R-nIE-IEHAdoRa0NjGguq801G_TjAy3o?e=klzhxV)
 - [Aplicaciones .NET con Docker y Kubernetes](https://1drv.ms/b/c/2c458d813fe54e00/IQCChP-h10GJT76POn7Oxp7cAWY-CXGzK-grY5qx1rocC-E?e=onVRfi)
 - [.NET 9 Microservices Modular Monolith & Vertical Slice](https://1drv.ms/b/c/2c458d813fe54e00/IQDclGNlSG1oQrUt8A5Lf6ofAVZUDDrAOcIjW0G1Hd_F8-Y?e=lc30Hf)
+- [Vertical Slice Architecture y Clean Architecture](https://1drv.ms/b/c/2c458d813fe54e00/IQATQc5qZudLTrK4Sivjr3-NAQ_SiuNow7WcLbcaAQLiGJI?e=b8yAOH)
 
 ## Tecnologías y áreas de interés
 
