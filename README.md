@@ -74,6 +74,7 @@ Me interesa crear soluciones que combinen:
 - Arquitectura sólida
 - Automatización
 - Escalabilidad
+- Integracion continua
 - Experiencia de usuario
 - Optimización de infraestructura
 - Integración con cloud y contenedores
