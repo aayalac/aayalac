@@ -57,6 +57,7 @@ Soy ingeniero de sistemas con experiencia en desarrollo de software y soluciones
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Cloud](https://img.shields.io/badge/Cloud-0052CC?style=flat-square)
 ![Data%20Science](https://img.shields.io/badge/Data%20Science-0A0A0A?style=flat-square)
+![Rust](https://shields.io/badge/-Rust-3776AB?style=flat&logo=rust)
 
 ## Proyectos actuales
 
