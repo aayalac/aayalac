@@ -77,7 +77,5 @@ Me interesa crear soluciones que combinen:
 - Automatización.
 - Escalabilidad.
 - Integración continua CI/CD.
-- Experiencia de usuario.
-- Optimización de infraestructura.
 - Integración con cloud y contenedores.
 - Potenciar la producción con IA.
