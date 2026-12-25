@@ -1,47 +1,48 @@
-## Ingeniero de Sistemas • Desarrollador • Cloud • Backend
+## Ingeniero de Sistemas · Desarrollador · Cloud · Backend
 
 [![GitHub](https://img.shields.io/badge/GitHub-aayalac-181717?style=for-the-badge&logo=github)](https://github.com/aayalac)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/tu-perfil)
 
 ## Sobre mí
 
-Soy ingeniero de sistemas con experiencia en desarrollo de software y soluciones tecnológicas orientadas a mejorar la infraestructura, automatizar procesos y optimizar la operación de negocio.
+Soy ingeniero de sistemas con experiencia en desarrollo de software y soluciones tecnológicas orientadas a mejorar la infraestructura, automatizar procesos y optimizar las operaciones del negocio.
 
 - Actualmente trabajo como desarrollador.
-- Tengo interés en desarrollar con ASP.NET, Django, Angular, React, SQL, Cloud Computing, Data Science, Docker y Kubernetes.
-- Busco colaborar con empresas que necesiten soluciones tecnológicas enfocadas en modernizar procesos, mejorar infraestructura y automatizar operaciones.
+- Tengo interés en desarrollar con ASP.NET, Django, Angular, React, SQL, computación en la nube, ciencia de datos, Docker y Kubernetes.
+- Busco colaborar con empresas que necesiten soluciones tecnológicas enfocadas en modernizar procesos, mejorar la infraestructura y automatizar operaciones.
 
 ## Logros
 
 - He implementado soluciones en proyectos con tecnología .NET, incluyendo:
-  - Arquitecturas de N capas
-  - Microservicios
-  - APIs (Swagger, REST, SOAP)
-  - Clean Architecture + DDD
-  - Vertical Slice
+  - Arquitecturas de N capas.
+  - Microservicios.
+  - APIs (Swagger, REST y SOAP).
+  - Clean Architecture + DDD.
+  - Vertical Slice.
 
 - He desarrollado soluciones con bases de datos como:
-  - SQL Server
-  - PL/SQL (Oracle)
-  - PostgreSQL
+  - SQL Server.
+  - PL/SQL (Oracle).
+  - PostgreSQL.
 
 - He implementado servicios de infraestructura local (IaaS) para varios clientes.
-  - Proxmox
-  - VMWare
+  - Proxmox.
+  - VMware.
 - He realizado despliegues con Docker y Kubernetes mediante CI/CD.
-  - Tecnologia Harbor
+  - Tecnología Harbor.
 
 ## Cursos y formación
 
-### Microsoft:
-  - [Azure AZ-900](https://learn.microsoft.com/api/credentials/share/es-es/MiguelAngelAyalaCastillo-7379/CD6AB482D1C183FE?sharingId=47537DBAB76168DD)
-  - [Azure SC-900](https://learn.microsoft.com/api/credentials/share/es-es/MiguelAngelAyalaCastillo-7379/A9FB89A53B2F119B?sharingId=47537DBAB76168DD)
+### Microsoft
 
-### Udemy:
+- [Azure AZ-900](https://learn.microsoft.com/api/credentials/share/es-es/MiguelAngelAyalaCastillo-7379/CD6AB482D1C183FE?sharingId=47537DBAB76168DD)
+- [Azure SC-900](https://learn.microsoft.com/api/credentials/share/es-es/MiguelAngelAyalaCastillo-7379/A9FB89A53B2F119B?sharingId=47537DBAB76168DD)
 
-- [ASP.NET Core y Clean Architecture con Domain Driven Design](https://1drv.ms/b/c/2c458d813fe54e00/IQDpXg_uXCSQS5MSbykvPnOVAY1GOOTsbfqDPxNkrIRPyCQ?e=4dRHoF)
-- [Github Copilot para Programadores .NET](https://1drv.ms/b/c/2c458d813fe54e00/IQBSjP4vs2zxTL5R-nIE-IEHAdoRa0NjGguq801G_TjAy3o?e=klzhxV)
-- [Aplicaciones .NET con Docker y Kubernetes](https://1drv.ms/b/c/2c458d813fe54e00/IQCChP-h10GJT76POn7Oxp7cAWY-CXGzK-grY5qx1rocC-E?e=onVRfi)
+### Udemy
+
+- [ASP.NET Core y Clean Architecture con Domain-Driven Design](https://1drv.ms/b/c/2c458d813fe54e00/IQDpXg_uXCSQS5MSbykvPnOVAY1GOOTsbfqDPxNkrIRPyCQ?e=4dRHoF)
+- [GitHub Copilot para programadores .NET](https://1drv.ms/b/c/2c458d813fe54e00/IQBSjP4vs2zxTL5R-nIE-IEHAdoRa0NjGguq801G_TjAy3o?e=klzhxV)
+- [Aplicaciones .NET con Docker y Kubernetes](https://1drv.ms/b/c/2c458d813fe54e00/IQCChP-h10GJT76POn7Oxp7cAWY-CXGzL-grY5qx1rocC-E?e=onVRfi)
 - [.NET 9 Microservices Modular Monolith & Vertical Slice](https://1drv.ms/b/c/2c458d813fe54e00/IQDclGNlSG1oQrUt8A5Lf6ofAVZUDDrAOcIjW0G1Hd_F8-Y?e=lc30Hf)
 - [Vertical Slice Architecture y Clean Architecture](https://1drv.ms/b/c/2c458d813fe54e00/IQATQc5qZudLTrK4Sivjr3-NAQ_SiuNow7WcLbcaAQLiGJI?e=b8yAOH)
 
@@ -63,19 +64,20 @@ Soy ingeniero de sistemas con experiencia en desarrollo de software y soluciones
 
 - Desarrollo proyectos con **Clean Architecture + DDD** y **Vertical Slice**.
 - Estoy aprendiendo despliegues CI/CD de contenedores con **Docker**, **Kubernetes** y **Minikube**.
-- Utilizo herramientas de IA orientadas al desarrollo, estimación, documentación y limpieza de código.
+- Utilizo herramientas de IA orientadas al desarrollo, la estimación, la documentación y la limpieza de código.
 - Estoy desarrollando un frontend en Angular para mostrar mi CV.
 - Estoy desplegando localmente un entorno con servicios de bases de datos, CRM Odoo, microservicios y contenedores.
-- Estoy trabajando en un pequeño proyecto para mejorar y proyectar finanzas personales, con la tecnología aún por definir.
-- Automatizo la selección de comidas con el proyecto [MenuSemanal](https://github.com/aayalac/MenuSemanal)
-- Aprendo Rust y realizo mis ejercicios en el repo [hola-cocacola](https://github.com/aayalac/hola-cocacola).
+- Estoy trabajando en un pequeño proyecto para mejorar y proyectar las finanzas personales, con la tecnología aún por definir.
+- Automatizo la selección de comidas con el proyecto [MenuSemanal](https://github.com/aayalac/MenuSemanal).
+- Aprendo Rust y realizo mis ejercicios en el repositorio [hola-cocacola](https://github.com/aayalac/hola-cocacola).
 
 ## Enfoque
 
 Me interesa crear soluciones que combinen:
+
 - Arquitectura sólida.
 - Automatización.
 - Escalabilidad.
-- Integración continua CI/CD.
-- Integración con cloud y contenedores.
+- Integración continua (CI/CD).
+- Integración con la nube y contenedores.
 - Potenciar la producción con IA.
